@@ -163,7 +163,6 @@ resource "aws_lambda_function" "snapshot_cleanup" {
   environment {
     variables = {
       SNAPSHOT_RETENTION_DAYS = tostring(var.snapshot_retention_days)
-      AWS_REGION              = var.aws_region
     }
   }
 
